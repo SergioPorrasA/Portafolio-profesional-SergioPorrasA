@@ -51,3 +51,13 @@ src/
 ```
 
 Las imágenes de los proyectos, certificados y reconocimientos están en las carpetas correspondientes de la raíz del proyecto.
+
+## Despliegue en GitHub Pages
+
+El workflow de GitHub Actions publica automáticamente el sitio al subir cambios a `main`.
+
+1. En GitHub, abre **Settings → Pages**.
+2. En **Build and deployment**, selecciona **GitHub Actions** como fuente.
+3. Espera a que termine el workflow **Deploy portfolio to GitHub Pages** en la pestaña **Actions**.
+
+El sitio estará disponible en `https://sergioporrasa.github.io/Portafolio-profesional-SergioPorrasA/`.
