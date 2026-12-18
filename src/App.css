@@ -2324,6 +2324,13 @@ body,
   background: #8e5acb;
 }
 
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
 .contact-email {
   width: fit-content;
   margin-top: 16px;

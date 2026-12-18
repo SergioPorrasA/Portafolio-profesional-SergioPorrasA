@@ -11,6 +11,7 @@ import cloudCertificate from '../certificados/HCIA-Cloud Computing V5.5 Course.p
 import databaseCertificate from '../certificados/Database Principles and Applications_ Based on openGauss.png'
 import githubAchievementsCertificate from '../certificados/Logros GitHub.jpg'
 import searchAiCertificate from '../certificados/Search and AI (Spanish).png'
+import cvUrl from '../CV_Porras_Avendaño_Sergio_Ezequiel.pdf?url'
 import './App.css'
 
 const projects = [ViralesPage.project, CasaBlancaPage.project, GraduatesPage.project]
@@ -359,9 +360,18 @@ function ContactSection() {
       <div className="section-shell contact-inner">
         <div className="eyebrow"><span className="eyebrow-dot" /> ¿TIENES UN PROYECTO EN MENTE?</div>
         <h2>Hagamos algo<br /><span>que importe.</span></h2>
-        <a className="button button-purple" href="https://github.com/SergioPorrasA" target="_blank" rel="noreferrer">
-          Ver GitHub <ArrowUpRightIcon />
-        </a>
+        <div className="contact-actions">
+          <a className="button button-purple" href="https://github.com/SergioPorrasA" target="_blank" rel="noreferrer">
+            Ver GitHub <ArrowUpRightIcon />
+          </a>
+          <a
+            className="button button-light"
+            href={cvUrl}
+            download="CV_Porras_Avendaño_Sergio_Ezequiel.pdf"
+          >
+            Descargar CV <ArrowDownIcon />
+          </a>
+        </div>
         <a className="contact-email" href="mailto:sergioporrasavendano@gmail.com">
           Contáctame: sergioporrasavendano@gmail.com
         </a>
