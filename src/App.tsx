@@ -11,10 +11,10 @@ import cloudCertificate from '../certificados/HCIA-Cloud Computing V5.5 Course.p
 import databaseCertificate from '../certificados/Database Principles and Applications_ Based on openGauss.png'
 import githubAchievementsCertificate from '../certificados/Logros GitHub.jpg'
 import searchAiCertificate from '../certificados/Search and AI (Spanish).png'
-import cvUrl from '../CV_Porras_Avendaño_Sergio_Ezequiel.pdf?url'
 import './App.css'
 
 const projects = [ViralesPage.project, CasaBlancaPage.project, GraduatesPage.project]
+const cvDownloadUrl = `${import.meta.env.BASE_URL}${encodeURIComponent('CV_Porras_Avendaño_Sergio_Ezequiel.pdf')}`
 type Project = (typeof projects)[number]
 
 const technologyGroups = [
@@ -366,7 +366,7 @@ function ContactSection() {
           </a>
           <a
             className="button button-light"
-            href={cvUrl}
+            href={cvDownloadUrl}
             download="CV_Porras_Avendaño_Sergio_Ezequiel.pdf"
           >
             Descargar CV <ArrowDownIcon />
